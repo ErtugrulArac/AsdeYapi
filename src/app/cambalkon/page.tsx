@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import CamBalkonHeroMedia from "@/components/cambalkon/hero-media";
+import heroStyles from "@/components/cambalkon/hero-media.module.css";
 import { ArrowDown, CheckCircle2, Phone } from "lucide-react";
 import { Outfit } from "next/font/google";
 import Wp from "@/components/wp";
@@ -60,17 +61,9 @@ export default function CamBalkonPage() {
       <CamBalkonStructuredData />
       <Wp conversionContext="cam-balkon" />
 
-      <section className="relative flex min-h-[680px] items-center justify-center overflow-hidden px-4 pb-20 pt-36 text-center sm:min-h-[760px]">
-        <Image
-          src="/cambalkon-hero.jpg"
-          alt="Bursa’da cam balkon uygulaması"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/45 to-black/70" aria-hidden="true" />
-        <div className="relative mx-auto max-w-5xl text-white">
+      <section className={`${heroStyles.hero} relative flex min-h-[680px] items-center justify-center overflow-hidden px-4 pb-20 pt-36 text-center sm:min-h-[760px]`}>
+        <CamBalkonHeroMedia />
+        <div className={`${heroStyles.content} relative mx-auto max-w-5xl text-white`}>
           <p className="mb-5 text-sm font-bold uppercase tracking-[0.28em] text-orange-400 sm:text-base">
             Doğrudan Üreticiden
           </p>
