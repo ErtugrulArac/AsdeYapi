@@ -31,7 +31,7 @@
 .control {
   position: absolute;
   z-index: 2;
-  right: 16px;
+  left: 16px;
   bottom: 24px;
   display: inline-flex;
   min-height: 44px;
@@ -95,7 +95,7 @@
   }
 
   .control {
-    right: max(24px, calc((100% - 1344px) / 2));
+    left: max(48px, calc((100% - 1344px) / 2));
   }
 }
 
