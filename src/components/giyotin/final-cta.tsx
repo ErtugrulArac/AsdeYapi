@@ -15,11 +15,10 @@ export default function CamBalkonFinalCta() {
         <div className="absolute -bottom-24 -left-20 size-72 rounded-full bg-black/10" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl">
           <h2 id="teklif-baslik" className="text-3xl font-black sm:text-4xl md:text-5xl">
-            Alanınıza Uygun Giyotin Camı Birlikte Planlayalım
+            Giyotin Cam İçin İlk Adımı Atalım
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-orange-50 sm:text-lg">
-            Balkonunuzun veya terasınızın fotoğrafını WhatsApp’tan gönderin. Ölçüyü,
-            kullanım beklentinizi ve motorlu sistemin uygulama detaylarını birlikte değerlendirelim.
+            Balkonunuzun, terasınızın veya işletmenizin fotoğrafını WhatsApp’tan gönderin. Nasıl kullanmak istediğinizi konuşarak başlayalım.
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <ConversionLink
@@ -30,7 +29,7 @@ export default function CamBalkonFinalCta() {
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-black px-6 py-3 font-bold text-white transition hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-orange-500"
             >
               <MessageCircle className="size-5" aria-hidden="true" />
-              Fotoğraf Gönder, Teklif İste
+              Fotoğraf Gönder
             </ConversionLink>
             <ConversionLink
               href={CONTACT.tel}
@@ -39,12 +38,11 @@ export default function CamBalkonFinalCta() {
               aria-label={`Asde Yapı ile telefonla görüş: ${CONTACT.displayPhone}`}
             >
               <Phone className="size-5" aria-hidden="true" />
-              Telefonla Görüş
+              Keşif İçin Ara
             </ConversionLink>
           </div>
           <p className="mx-auto mt-6 max-w-2xl text-sm leading-6 text-orange-50">
-            Alanın fotoğrafı ön değerlendirmeye yardımcı olur; kesin teklif yerinde ölçü
-            ve uygulama detayları sonrasında hazırlanır.
+            Bursa’daki uygulamalarımız için bizimle doğrudan görüşebilirsiniz.
           </p>
         </div>
       </div>

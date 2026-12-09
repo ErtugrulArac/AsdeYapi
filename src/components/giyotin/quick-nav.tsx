@@ -11,7 +11,7 @@ const links = [
   { href: "#nasil-calisir", label: "Nasıl Çalışır?", icon: LayoutGrid },
   { href: "#uygulamalar", label: "Uygulamalar", icon: Images },
   { href: "#fiyat", label: "Fiyatlandırma", icon: Calculator },
-  { href: "#kullanim", label: "Kullanım Alanları", icon: ThermometerSun },
+  { href: "#kullanim", label: "Cam Seçimi", icon: ThermometerSun },
   { href: "#surec", label: "Süreç", icon: ListChecks },
   { href: "#sss", label: "Sık Sorulanlar", icon: CircleHelp },
 ] as const;

@@ -17,7 +17,7 @@ export default function CamBalkonFaq() {
             Sık Sorulan Sorular
           </h2>
           <p className="mt-5 max-w-md text-base leading-7 text-neutral-600">
-            Motorlu giyotin cam, kullanım alanları, ölçü ve teklif süreci hakkında kısa yanıtlar.
+            Cam seçimi, temizlik, bağımsız açılma ve üretim hakkında kısa yanıtlar.
           </p>
         </div>
 

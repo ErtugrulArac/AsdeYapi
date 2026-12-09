@@ -19,8 +19,8 @@ import { CONTACT } from "@/lib/contact";
 
 
 const outfit = Outfit({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700", "800", "900"] });
-const title = "Bursa Motorlu Giyotin Cam Sistemleri | Asde Yapı";
-const description = "Bursa’da motorlu giyotin cam: kumandayla açılıp kapanan panel hareketini inceleyin. Balkon, teras veya işletmeniz için fotoğraf ve ölçü paylaşarak teklif isteyin.";
+const title = "Bursa Motorlu Giyotin Cam | Ölçüye Özel Üretim – Asde Yapı";
+const description = "Bursa’da ölçüye özel motorlu giyotin cam üretimi ve montajı yapıyoruz. Teklif için balkon, teras veya işletmenizin fotoğrafını WhatsApp’tan gönderin.";
 export const metadata: Metadata = {
   title, description,
   alternates: { canonical: "https://asdeyapi.com/giyotin" },
@@ -38,16 +38,15 @@ export default function GiyotinPage() {
         <GiyotinHeroMedia />
         <div className={`${heroStyles.content} relative mx-auto max-w-5xl text-white`}>
           <p className="mb-5 text-sm font-bold uppercase tracking-[0.28em] text-orange-400 sm:text-base">
-            Bursa’da giyotin cam
+            ÖLÇÜYE ÖZEL ÜRETİM
           </p>
           <h1 className="text-4xl font-black leading-tight drop-shadow-xl sm:text-5xl md:text-6xl lg:text-7xl">
             Bursa Motorlu Giyotin Cam Sistemleri
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-neutral-200 sm:text-lg sm:leading-8 md:text-xl">
-            Kumandayla açılıp kapanan giyotin camı Bursa’daki balkon, teras ve
-            işletmeniz için planlıyoruz.
+            Bursa’da balkon, teras ve işletmeler için ölçüye özel motorlu giyotin cam üretiyor ve montajını yapıyoruz. Cam panelleri kumandayla indirip kaldırarak açıklığı istediğiniz seviyede ayarlayabilirsiniz.
           </p>
-          <ul className="mt-6 flex flex-wrap justify-center gap-3 text-sm font-semibold text-white">
+          <ul className="mt-6 hidden flex-wrap justify-center gap-3 text-sm font-semibold text-white sm:flex">
             {["Kumandalı Kullanım", "Özel Ölçü", "Bursa’da Uygulama"].map((label) => (
               <li key={label} className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/30 px-4 py-2">
                 <CheckCircle2 className="size-4 shrink-0 text-orange-400" aria-hidden="true" />
@@ -63,7 +62,7 @@ export default function GiyotinPage() {
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-orange-600 px-7 py-3 font-bold text-white shadow-lg transition hover:bg-orange-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
               <Phone className="size-5" aria-hidden="true" />
-              Keşif ve Ölçü Talep Et
+              Keşif İçin Ara
             </ConversionLink>
             <ConversionLink
               href={GIYOTIN_WHATSAPP_URL}
@@ -73,7 +72,7 @@ export default function GiyotinPage() {
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/60 bg-white/10 px-7 py-3 font-bold text-white backdrop-blur transition hover:bg-white hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
-              WhatsApp’tan Yaz
+              Fotoğraf Gönder
             </ConversionLink>
           </div>
         </div>

@@ -2,32 +2,32 @@ import { ClipboardCheck, Factory, MessagesSquare, Ruler } from "lucide-react";
 
 const steps = [
   {
-    title: "İhtiyacın Belirlenmesi",
-    description: "Alanın kullanım amacı ve motorlu giyotin cam beklentisi konuşulur.",
+    title: "İhtiyacınızı Dinliyoruz",
+    description: "Alanı hangi mevsimlerde kullandığınızı, havalandırma ve temizlik beklentinizi konuşuyoruz.",
     icon: MessagesSquare,
   },
   {
-    title: "Yerinde Ölçü",
-    description: "En, yükseklik, köşe, dönüş ve montaj detayları ölçülür.",
+    title: "Keşifte Ölçü Alıyoruz",
+    description: "Cephenin enini, yüksekliğini ve montaj yapılacak yüzeyleri yerinde inceliyoruz.",
     icon: Ruler,
   },
   {
-    title: "Sistem ve Teklif",
-    description: "Cam, profil, motor, panel bölümleri ve teklif netleştirilir.",
+    title: "Teklifi Netleştiriyoruz",
+    description: "Cam seçimini, istenen açılma düzenini ve uygulamanın kapsamını teklifimizde belirtiyoruz.",
     icon: ClipboardCheck,
   },
   {
-    title: "İmalat ve Montaj",
-    description: "Onaylanan ölçü ve sistem detaylarına göre üretim ve montaj planlanır. Termin, teklif aşamasında proje için teyit edilir.",
+    title: "Üretiyor ve Monte Ediyoruz",
+    description: "Onayladığınız ölçülere göre sistemi üretiyor, montajını yapıyor ve kullanımını birlikte gözden geçiriyoruz.",
     icon: Factory,
   },
 ] as const;
 
 const principles = [
-  "Ölçüye özel uygulama",
-  "İhtiyaca uygun sistem seçimi",
-  "Teklif öncesi detaylı ölçü",
-  "İmalat ve montajın birlikte planlanması",
+  "Kullanımınıza göre cam seçimi",
+  "İhtiyacınıza göre açılma",
+  "Temizliğe erişim",
+  "Yüzeye uygun montaj",
 ] as const;
 
 export default function CamBalkonProcess() {
@@ -38,6 +38,9 @@ export default function CamBalkonProcess() {
           <h2 id="prensipler-baslik" className="text-center text-2xl font-black text-neutral-950 sm:text-3xl">
             Uygulama Yaklaşımımız
           </h2>
+          <p className="mx-auto mt-5 max-w-3xl text-center text-base leading-7 text-neutral-700">
+            Açıklığın nasıl bölüneceğini ölçü aşamasında sizinle belirliyor, giyotin cam sistemini bu ölçülere göre üretiyoruz.
+          </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {principles.map((principle, index) => (
               <article key={principle} className="rounded-2xl bg-white p-6 shadow-sm">
