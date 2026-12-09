@@ -25,6 +25,7 @@ import {
 } from "@/components/ui/navigation-menu";
 import { CONTACT } from "@/lib/contact";
 import { cn } from "@/lib/utils";
+import RouteContactLink from "@/components/giyotin/route-contact-link";
 
 const discoveryMessage = encodeURIComponent(
   "Merhaba, projem için ücretsiz keşif ve fiyat bilgisi almak istiyorum.",
@@ -54,7 +55,7 @@ const premiumSystems: SystemLink[] = [
   {
     title: "Giyotin Cam",
     description: "Motorlu, panoramik ve güvenli cam çözümü.",
-    href: "/#premium-sistemler",
+    href: "/giyotin",
     icon: PanelsTopLeft,
   },
   {
@@ -97,7 +98,7 @@ const navigationLinkClass =
   "relative inline-flex min-h-11 items-center rounded-full px-3 text-[13px] font-bold tracking-[-0.01em] text-white/78 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0d0c] xl:px-4 xl:text-sm";
 
 function isSystemRoute(pathname: string) {
-  return ["/cambalkon", "/sineklik", "/pvc", "/dusakabin"].some(
+  return ["/cambalkon", "/giyotin", "/sineklik", "/pvc", "/dusakabin"].some(
     (route) => pathname === route || pathname.startsWith(`${route}/`),
   );
 }
@@ -220,7 +221,7 @@ export default function DesktopNavigation() {
 
         <NavigationMenuItem className="ml-1.5">
           <NavigationMenuLink asChild>
-            <a
+            <RouteContactLink channel="whatsapp"
               href={discoveryUrl}
               target="_blank"
               rel="noreferrer"
@@ -228,7 +229,7 @@ export default function DesktopNavigation() {
             >
               <Sparkles className="size-4" aria-hidden="true" />
               Ücretsiz Keşif
-            </a>
+            </RouteContactLink>
           </NavigationMenuLink>
         </NavigationMenuItem>
       </NavigationMenuList>

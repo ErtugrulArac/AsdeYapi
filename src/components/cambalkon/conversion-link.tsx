@@ -5,7 +5,9 @@ import type { ComponentProps, MouseEvent } from "react";
 type ConversionName =
   | "cam-balkon-phone-click"
   | "cam-balkon-whatsapp-click"
-  | "cam-balkon-quote-click";
+  | "cam-balkon-quote-click"
+  | "giyotin-phone-click"
+  | "giyotin-whatsapp-click";
 
 type Gtag = (...args: unknown[]) => void;
 
@@ -22,6 +24,8 @@ const eventNames: Record<ConversionName, string> = {
   "cam-balkon-phone-click": "cam_balkon_phone_click",
   "cam-balkon-whatsapp-click": "cam_balkon_whatsapp_click",
   "cam-balkon-quote-click": "cam_balkon_quote_click",
+  "giyotin-phone-click": "giyotin_phone_click",
+  "giyotin-whatsapp-click": "giyotin_whatsapp_click",
 };
 
 export default function ConversionLink({
@@ -38,7 +42,7 @@ export default function ConversionLink({
 
     const gtag = (window as Window & { gtag?: Gtag }).gtag;
     gtag?.("event", eventNames[conversion], {
-      event_category: "cam_balkon",
+      event_category: conversion.startsWith("giyotin-") ? "giyotin" : "cam_balkon",
       link_url: href,
     });
 
