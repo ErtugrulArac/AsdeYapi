@@ -1,0 +1,6 @@
+.media { isolation: isolate; }
+.poster, .video { object-fit: cover; object-position: 50% 45%; }
+.poster { height: 100%; width: 100%; }
+@media (min-width: 1024px) {
+  .poster, .video { object-position: 50% 40%; }
+}

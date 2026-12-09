@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import { CONTACT } from "@/lib/contact";
 import { cn } from "@/lib/utils";
+import RouteContactLink from "@/components/giyotin/route-contact-link";
 
 interface ResponsiveLinkProps {
   pathname: string;
@@ -15,7 +16,7 @@ const mobileLinks = [
   { title: "Ana Sayfa", href: "/" },
   { title: "Motorlu Pergola", href: "/#premium-sistemler" },
   { title: "Bioklimatik Pergola", href: "/#premium-sistemler" },
-  { title: "Giyotin Cam", href: "/#premium-sistemler" },
+  { title: "Giyotin Cam", href: "/giyotin" },
   { title: "Cam Balkon", href: "/cambalkon" },
   { title: "Projeler", href: "/#projeler" },
   { title: "Sineklik Sistemleri", href: "/sineklik" },
@@ -71,7 +72,7 @@ export default function ResponsiveLink({ pathname, closeMenu }: ResponsiveLinkPr
       </nav>
 
       <div className="mt-auto grid gap-3 border-t border-white/10 pt-5 sm:grid-cols-2">
-        <a
+        <RouteContactLink channel="whatsapp"
           href={mobileWhatsappUrl}
           target="_blank"
           rel="noreferrer"
@@ -81,8 +82,8 @@ export default function ResponsiveLink({ pathname, closeMenu }: ResponsiveLinkPr
           <MessageCircle className="size-4" aria-hidden="true" />
           WhatsApp’tan Teklif Al
           <ArrowUpRight className="size-3.5" aria-hidden="true" />
-        </a>
-        <a
+        </RouteContactLink>
+        <RouteContactLink channel="phone"
           href={CONTACT.tel}
           onClick={closeMenu}
           aria-label={`Asde Yapı’yı ara: ${CONTACT.displayPhone}`}
@@ -90,7 +91,7 @@ export default function ResponsiveLink({ pathname, closeMenu }: ResponsiveLinkPr
         >
           <Phone className="size-4" aria-hidden="true" />
           Hemen Ara
-        </a>
+        </RouteContactLink>
       </div>
       <p className="py-3 text-center text-xs font-semibold text-white/38">
         {CONTACT.displayPhone}

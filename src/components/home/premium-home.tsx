@@ -46,7 +46,7 @@ const premiumSystems = [
       "Dikey hareketli cam modülleriyle manzarayı korurken mekânı hava koşullarına göre dönüştürür.",
     image: "/images/home/motorlu-giyotin-cam.webp",
     imagePosition: "object-[54%_50%]",
-    href: "/cambalkon#teklif",
+    href: "/giyotin",
   },
   {
     number: "04",
@@ -63,6 +63,7 @@ const premiumSystems = [
 const projects = [
   {
     title: "Ticari Alanlarda Giyotin Cam",
+    href: "/giyotin",
     category: "Kafe ve restoran çözümleri",
     image: "/images/home/motorlu-giyotin-cam-ticari.webp",
     imagePosition: "object-[50%_52%]",
@@ -295,7 +296,7 @@ export default function PremiumHome() {
             {projects.map((project, index) => (
               <Link
                 key={project.title}
-                href="/cambalkon"
+                href={"href" in project ? project.href : "/cambalkon"}
                 className={`group relative isolate min-h-[430px] min-w-[84%] snap-center overflow-hidden rounded-[1.6rem] bg-neutral-900 shadow-[0_25px_70px_-35px_rgba(0,0,0,0.55)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-600 focus-visible:ring-offset-4 sm:min-w-[58%] lg:min-w-0 ${
                   index === 0 || index === 3 ? "lg:col-span-7" : "lg:col-span-5"
                 }`}

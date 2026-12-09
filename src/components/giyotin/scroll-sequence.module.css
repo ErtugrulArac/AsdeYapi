@@ -1,0 +1,29 @@
+.section {
+  --pin-top: 134px;
+  --scene-height: calc(100lvh - 134px);
+  --product-height: min(70svh, calc(100svh - 172px), 700px);
+  --scroll-distance: clamp(280px, 56svh, 520px);
+  color: white;
+  background: transparent;
+  scroll-margin-top: 10rem;
+}
+.headingSurface { background: #272a2e; padding: 5rem 1rem 3rem; }
+.heading { max-width: 48rem; margin-inline: auto; text-align: center; }
+.track { height: auto; background: transparent; }
+.scene { background: #272a2e; padding: 12px 1rem 5rem; }
+.inner { width: 100%; max-width: 80rem; margin-inline: auto; }
+.product { height: var(--product-height); display: flex; justify-content: center; align-items: center; }
+.svg { display: block; height: 100%; width: auto; max-width: 100%; overflow: visible; }
+.section[data-motion="true"] .track { height: calc(var(--scene-height) + var(--scroll-distance)); }
+.section[data-motion="true"] .scene { position: sticky; top: var(--pin-top); height: var(--scene-height); padding-bottom: 0; }
+@media (max-width: 639px) {
+  .section { --product-height: max(120px, min(70svh, calc(100svh - 320px))); }
+}
+@media (min-width: 640px) {
+  .headingSurface { padding-top: 6rem; }
+  .scene { padding-bottom: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section[data-motion="true"] .track { height: auto; }
+  .section[data-motion="true"] .scene { position: static; height: auto; padding-bottom: 5rem; }
+}
